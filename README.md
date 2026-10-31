@@ -1,3 +1,13 @@
+# 歷史版本：ProCropper 獨立網頁版
+
+> 本倉庫已退役並保留作歷史參考。這裡的 `index.html`（Pro Cropper V9.5）是舊獨立網頁版，不是目前 owl 載入的 ProCropper 外掛。
+>
+> 目前 owl 整合版由 SuccubusStudio/Source 私人倉庫的 `owl/plugins/procropper` 維護，需有存取權。兩套版本號分開，不能以 V9.5 和 2.x 判斷新舊。
+>
+> 本倉庫不再同步 owl 外掛的修正。以下保留原始使用說明。
+
+---
+
 🎨 1. 視覺與 UI 特色
 
 這部分決定了你工作時的爽感，目前這版走的是賽博深邃風：
